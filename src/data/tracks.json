@@ -1,0 +1,62 @@
+[
+  {
+    "id": "trk-001",
+    "title": "Midnight Horizon",
+    "artist": "Kairo Wave",
+    "album": "Neon Sketches",
+    "duration": 24,
+    "genre": "Synthwave",
+    "coverUrl": "/covers/midnight-horizon.svg",
+    "audioUrl": "/audio/midnight-horizon.wav"
+  },
+  {
+    "id": "trk-002",
+    "title": "Velvet Rain",
+    "artist": "Lumen & Moss",
+    "album": "After Hours",
+    "duration": 22,
+    "genre": "Ambient",
+    "coverUrl": "/covers/velvet-rain.svg",
+    "audioUrl": "/audio/velvet-rain.wav"
+  },
+  {
+    "id": "trk-003",
+    "title": "Solar Drift",
+    "artist": "Aurelia Pulse",
+    "album": "Daybreak Tapes",
+    "duration": 26,
+    "genre": "Chillwave",
+    "coverUrl": "/covers/solar-drift.svg",
+    "audioUrl": "/audio/solar-drift.wav"
+  },
+  {
+    "id": "trk-004",
+    "title": "Glass Harbor",
+    "artist": "Soren Tide",
+    "album": "Coastal Echo",
+    "duration": 20,
+    "genre": "Lo-Fi",
+    "coverUrl": "/covers/glass-harbor.svg",
+    "audioUrl": "/audio/glass-harbor.wav"
+  },
+  {
+    "id": "trk-005",
+    "title": "Pine Echoes",
+    "artist": "Northbound",
+    "album": "Timberline",
+    "duration": 25,
+    "genre": "Acoustic Electronic",
+    "coverUrl": "/covers/pine-echoes.svg",
+    "audioUrl": "/audio/pine-echoes.wav"
+  },
+  {
+    "id": "trk-006",
+    "title": "Amber Tape",
+    "artist": "Kairo Wave",
+    "album": "Neon Sketches",
+    "duration": 21,
+    "genre": "Synthwave",
+    "coverUrl": "/covers/amber-tape.svg",
+    "audioUrl": "/audio/amber-tape.wav"
+  }
+]
